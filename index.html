@@ -1,0 +1,1723 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="silk-ivory">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VELOURA HAIR — Catalog VLR-5000 | Luxury Hair Care & Styling</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-primary: #faf8f5;
+      --bg-secondary: #f2ede4;
+      --bg-card: #ffffff;
+      --bg-elevated: #f7f4ee;
+      --text-primary: #1d1b18;
+      --text-secondary: #5c564d;
+      --text-muted: #8a8275;
+      --accent: #b68d40;
+      --accent-hover: #99732d;
+      --accent-soft: rgba(182, 141, 64, 0.14);
+      --accent-contrast: #ffffff;
+      --border-color: rgba(29, 27, 24, 0.11);
+      --shadow-soft: 0 12px 32px -12px rgba(29, 27, 24, 0.08);
+      --shadow-card: 0 4px 18px -6px rgba(29, 27, 24, 0.06);
+      --glass-bg: rgba(250, 248, 245, 0.84);
+    }
+
+    html[data-theme="obsidian-salon"] {
+      --bg-primary: #0d0c0b;
+      --bg-secondary: #181412;
+      --bg-card: #151210;
+      --bg-elevated: #211c19;
+      --text-primary: #f6efe9;
+      --text-secondary: #c9b9ad;
+      --text-muted: #8f7e72;
+      --accent: #dfa085;
+      --accent-hover: #ebb49d;
+      --accent-soft: rgba(223, 160, 133, 0.16);
+      --accent-contrast: #140f0c;
+      --border-color: rgba(246, 239, 233, 0.12);
+      --shadow-soft: 0 16px 36px -12px rgba(0, 0, 0, 0.65);
+      --shadow-card: 0 6px 20px -8px rgba(0, 0, 0, 0.5);
+      --glass-bg: rgba(13, 12, 11, 0.84);
+    }
+
+    html[data-theme="botanical-sage"] {
+      --bg-primary: #f3f6f1;
+      --bg-secondary: #e5ece2;
+      --bg-card: #fbfdf9;
+      --bg-elevated: #ebf1e8;
+      --text-primary: #17291e;
+      --text-secondary: #435c4b;
+      --text-muted: #6d8574;
+      --accent: #255c3c;
+      --accent-hover: #1b472d;
+      --accent-soft: rgba(37, 92, 60, 0.13);
+      --accent-contrast: #ffffff;
+      --border-color: rgba(23, 41, 30, 0.12);
+      --shadow-soft: 0 12px 32px -12px rgba(23, 41, 30, 0.1);
+      --shadow-card: 0 4px 18px -6px rgba(23, 41, 30, 0.06);
+      --glass-bg: rgba(243, 246, 241, 0.85);
+    }
+
+    html[data-theme="midnight-velvet"] {
+      --bg-primary: #0f1021;
+      --bg-secondary: #191a33;
+      --bg-card: #15172d;
+      --bg-elevated: #212342;
+      --text-primary: #f2effc;
+      --text-secondary: #c5bfe0;
+      --text-muted: #8b84ab;
+      --accent: #c5c9e8;
+      --accent-hover: #dce0f7;
+      --accent-soft: rgba(197, 201, 232, 0.16);
+      --accent-contrast: #101124;
+      --border-color: rgba(242, 239, 252, 0.13);
+      --shadow-soft: 0 16px 38px -12px rgba(5, 6, 15, 0.7);
+      --shadow-card: 0 6px 22px -8px rgba(5, 6, 15, 0.55);
+      --glass-bg: rgba(15, 16, 33, 0.84);
+    }
+
+    html[data-theme="amber-glow"] {
+      --bg-primary: #f7efe2;
+      --bg-secondary: #ecdec6;
+      --bg-card: #fdf9f2;
+      --bg-elevated: #f2e5d0;
+      --text-primary: #2f170c;
+      --text-secondary: #633924;
+      --text-muted: #8f5c41;
+      --accent: #b85d19;
+      --accent-hover: #96490f;
+      --accent-soft: rgba(184, 93, 25, 0.14);
+      --accent-contrast: #ffffff;
+      --border-color: rgba(47, 23, 12, 0.13);
+      --shadow-soft: 0 12px 32px -12px rgba(47, 23, 12, 0.12);
+      --shadow-card: 0 4px 18px -6px rgba(47, 23, 12, 0.07);
+      --glass-bg: rgba(247, 239, 226, 0.85);
+    }
+
+    * {
+      box-sizing: border-box;
+      transition: background-color 0.28s ease, color 0.22s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      overflow-x: hidden;
+    }
+
+    .font-serif-luxury {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    .veloura-glass {
+      background: var(--glass-bg);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+
+    .veloura-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-card);
+    }
+
+    .veloura-card:hover {
+      box-shadow: var(--shadow-soft);
+      border-color: var(--accent);
+    }
+
+    .veloura-elevated {
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--border-color);
+    }
+
+    .veloura-accent-btn {
+      background-color: var(--accent);
+      color: var(--accent-contrast);
+    }
+
+    .veloura-accent-btn:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    @keyframes pulseRing {
+      0% { transform: scale(0.95); opacity: 0.7; }
+      70% { transform: scale(1.25); opacity: 0; }
+      100% { transform: scale(1.25); opacity: 0; }
+    }
+
+    .sound-wave-bar {
+      animation: eqBounce 1.1s ease-in-out infinite;
+    }
+    .sound-wave-bar:nth-child(2) { animation-delay: 0.18s; }
+    .sound-wave-bar:nth-child(3) { animation-delay: 0.36s; }
+    .sound-wave-bar:nth-child(4) { animation-delay: 0.52s; }
+
+    @keyframes eqBounce {
+      0%, 100% { height: 5px; }
+      50% { height: 16px; }
+    }
+
+    .paused-wave .sound-wave-bar {
+      animation: none;
+      height: 4px;
+      opacity: 0.45;
+    }
+
+    @media print {
+      body * {
+        visibility: hidden;
+      }
+      #receipt-print-area, #receipt-print-area * {
+        visibility: visible;
+      }
+      #receipt-print-area {
+        position: fixed;
+        inset: 0;
+        background: #ffffff !important;
+        color: #111111 !important;
+        padding: 28px !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- TOP ANNOUNCEMENT & THEME BAR -->
+  <div style="background-color: var(--bg-secondary); border-bottom: 1px solid var(--border-color);" class="text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2 font-medium" style="color: var(--text-secondary);">
+        <span class="inline-block w-2 h-2 rounded-full" style="background-color: var(--accent);"></span>
+        <span>CATALOG <strong>VLR-5000</strong> • 5,000 Curated Hair Formulations &amp; Tools • Use code <strong style="color: var(--accent);">VELOURA15</strong> for 15% off</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <button id="open-orders-top-btn" class="inline-flex items-center gap-1.5 font-semibold hover:underline cursor-pointer" style="color: var(--text-primary);">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          <span>Order History (<span id="top-order-count">0</span>)</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY MAIN NAVIGATION WITH 5-THEME SWITCHER -->
+  <header class="sticky top-0 z-40 veloura-glass" style="border-bottom: 1px solid var(--border-color);">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <!-- Custom SVG Brand Logo -->
+      <a href="#top" id="brand-home-link" class="flex items-center gap-3 group focus:outline-none">
+        <svg class="w-11 h-11 shrink-0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="VELOURA HAIR Logo">
+          <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="1.4" style="color: var(--accent); opacity: 0.45;" />
+          <!-- Botanical Droplet + Flowing Hair Strands -->
+          <path d="M32 10C32 10 18 27.2 18 38.5C18 46.5081 24.268 53 32 53C39.732 53 46 46.5081 46 38.5C46 27.2 32 10 32 10Z" fill="currentColor" style="color: var(--accent); opacity: 0.16;" stroke="currentColor" stroke-width="1.8" />
+          <path d="M25 36C25 28.5 30 22 32 17C34 22 39 28.5 39 36C39 40.8 36 44.5 32 45.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" style="color: var(--accent);" />
+          <path d="M22.5 39.5C24.5 44.5 28.2 47.8 32 48.5C35.8 47.8 39.5 44.5 41.5 39.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" style="color: var(--text-primary);" />
+        </svg>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="font-serif-luxury text-2xl sm:text-[26px] font-bold tracking-[0.18em] leading-none" style="color: var(--text-primary);">VELOURA</span>
+            <span class="text-[10px] font-bold tracking-wider px-2 py-0.5 rounded-full" style="background-color: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent);">VLR-5000</span>
+          </div>
+          <div class="text-[10px] tracking-[0.22em] uppercase mt-0.5 font-medium" style="color: var(--text-muted);">Atelier Hair &amp; Scalp Science</div>
+        </div>
+      </a>
+
+      <!-- Persistent 5-Theme Toggle Switcher -->
+      <div class="flex items-center gap-1.5 p-1 rounded-full veloura-elevated overflow-x-auto max-w-full no-scrollbar" role="group" aria-label="5-Theme Switcher">
+        <span class="hidden md:inline text-[11px] font-semibold px-2.5" style="color: var(--text-muted);">Theme:</span>
+        <button data-theme-btn="silk-ivory" title="Silk Ivory" class="theme-pill flex items-center gap-1.5 px-2.5 py-1.5 rounded-full text-xs font-medium cursor-pointer whitespace-nowrap">
+          <span class="w-3 h-3 rounded-full border border-black/20" style="background: linear-gradient(135deg, #faf8f5 50%, #b68d40 50%);"></span>
+          <span>Silk Ivory</span>
+        </button>
+        <button data-theme-btn="obsidian-salon" title="Obsidian Salon" class="theme-pill flex items-center gap-1.5 px-2.5 py-1.5 rounded-full text-xs font-medium cursor-pointer whitespace-nowrap">
+          <span class="w-3 h-3 rounded-full border border-white/25" style="background: linear-gradient(135deg, #0d0c0b 50%, #dfa085 50%);"></span>
+          <span>Obsidian Salon</span>
+        </button>
+        <button data-theme-btn="botanical-sage" title="Botanical Sage" class="theme-pill flex items-center gap-1.5 px-2.5 py-1.5 rounded-full text-xs font-medium cursor-pointer whitespace-nowrap">
+          <span class="w-3 h-3 rounded-full border border-black/20" style="background: linear-gradient(135deg, #e5ece2 50%, #255c3c 50%);"></span>
+          <span>Botanical Sage</span>
+        </button>
+        <button data-theme-btn="midnight-velvet" title="Midnight Velvet" class="theme-pill flex items-center gap-1.5 px-2.5 py-1.5 rounded-full text-xs font-medium cursor-pointer whitespace-nowrap">
+          <span class="w-3 h-3 rounded-full border border-white/25" style="background: linear-gradient(135deg, #0f1021 50%, #c5c9e8 50%);"></span>
+          <span>Midnight Velvet</span>
+        </button>
+        <button data-theme-btn="amber-glow" title="Amber Glow" class="theme-pill flex items-center gap-1.5 px-2.5 py-1.5 rounded-full text-xs font-medium cursor-pointer whitespace-nowrap">
+          <span class="w-3 h-3 rounded-full border border-black/20" style="background: linear-gradient(135deg, #ecdec6 50%, #b85d19 50%);"></span>
+          <span>Amber Glow</span>
+        </button>
+      </div>
+
+      <!-- Shopping Bag Button -->
+      <button id="open-cart-btn" class="relative flex items-center gap-2.5 px-4 py-2.5 rounded-full font-semibold text-sm veloura-accent-btn cursor-pointer shadow-sm">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.1" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+        <span>Bag</span>
+        <span id="cart-badge-count" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full text-xs font-bold" style="background-color: var(--bg-primary); color: var(--text-primary);">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO BANNER -->
+  <section id="top" class="relative overflow-hidden" style="background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-primary) 65%); border-bottom: 1px solid var(--border-color);">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10 sm:py-14 grid lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-7 space-y-5">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold tracking-wide" style="background-color: var(--accent-soft); color: var(--accent);">
+          <span>✦ COMPLETE 5,000-MODEL COLLECTION • VLR-0001 TO VLR-5000</span>
+        </div>
+        <h1 class="font-serif-luxury text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.05] tracking-tight">
+          Sculpted Shine, <span style="color: var(--accent);" class="italic">Botanical</span> Precision.
+        </h1>
+        <p class="text-sm sm:text-base max-w-2xl leading-relaxed" style="color: var(--text-secondary);">
+          Explore 5,000 engineered hair rituals, botanical serums, curl sculptors, and precision thermal tools tailored for straight, wavy, curly, coily, damaged, and color-treated hair across men and women.
+        </p>
+        <div class="flex flex-wrap items-center gap-3 pt-1">
+          <a href="#catalog-section" class="px-6 py-3 rounded-full text-sm font-semibold veloura-accent-btn inline-flex items-center gap-2">
+            <span>Browse 5,000 Products</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </a>
+          <button id="quick-sample-product-btn" class="px-5 py-3 rounded-full text-sm font-semibold veloura-elevated cursor-pointer inline-flex items-center gap-2">
+            <svg class="w-4 h-4" style="color: var(--accent);" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <span>Open Interactive Studio View</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 grid grid-cols-2 gap-3.5">
+        <div class="veloura-card rounded-2xl overflow-hidden group cursor-pointer" onclick="openProductDetail(1)">
+          <div class="aspect-[4/4] overflow-hidden relative" style="background-color: var(--bg-elevated);">
+            <img id="hero-img-1" src="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Veloura Salon Elixir" class="w-full h-full object-cover group-hover:scale-105 duration-500" />
+            <span class="absolute bottom-2.5 left-2.5 px-2.5 py-1 rounded-full text-[11px] font-semibold veloura-glass">VLR-0001 • Elixir</span>
+          </div>
+        </div>
+        <div class="veloura-card rounded-2xl overflow-hidden group cursor-pointer mt-6" onclick="openProductDetail(2005)">
+          <div class="aspect-[4/4] overflow-hidden relative" style="background-color: var(--bg-elevated);">
+            <img id="hero-img-2" src="https://images.pexels.com/photos/3738341/pexels-photo-3738341.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Veloura Botanical Serum" class="w-full h-full object-cover group-hover:scale-105 duration-500" />
+            <span class="absolute bottom-2.5 left-2.5 px-2.5 py-1 rounded-full text-[11px] font-semibold veloura-glass">VLR-2005 • Serum</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 CLICKABLE CATEGORIES STRIP -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 pt-8 pb-4">
+    <div class="flex items-center justify-between mb-3.5">
+      <h2 class="font-serif-luxury text-2xl sm:text-3xl font-bold">Explore by Category</h2>
+      <button id="clear-category-btn" class="text-xs font-semibold px-3 py-1.5 rounded-full veloura-elevated cursor-pointer hidden">Reset Category</button>
+    </div>
+    <div id="category-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+      <!-- Populated dynamically -->
+    </div>
+  </section>
+
+  <!-- FILTER BAR + SEARCH + CATALOG (50 ITEMS PER PAGE) -->
+  <main id="catalog-section" class="max-w-7xl mx-auto px-4 sm:px-6 py-6 flex-1 w-full">
+    <div class="veloura-card rounded-2xl p-4 sm:p-5 mb-6 space-y-4">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+        <!-- Search Input -->
+        <div class="relative flex-1">
+          <svg class="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2" style="color: var(--text-muted);" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          <input id="search-input" type="text" placeholder="Search by SKU (e.g. VLR-0042), name, ingredient (Rosemary, Keratin, Biotin)..." class="w-full pl-10 pr-9 py-2.5 rounded-xl text-sm outline-none" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);" />
+          <button id="clear-search-btn" title="Clear search" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-xs font-bold px-1.5 py-0.5 rounded cursor-pointer" style="color: var(--text-muted);">✕</button>
+        </div>
+
+        <!-- Sort + Reset Filters -->
+        <div class="flex flex-wrap items-center gap-2.5">
+          <select id="sort-select" class="px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-medium outline-none cursor-pointer" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);">
+            <option value="sku-asc">Catalog Order (VLR-0001 → VLR-5000)</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="rating-desc">Highest Rated</option>
+          </select>
+          <button id="reset-all-filters-btn" class="px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold veloura-elevated cursor-pointer">
+            Reset All Filters
+          </button>
+        </div>
+      </div>
+
+      <!-- Faceted Filter Row: Hair Type, Hair Concern, Gender/Audience, Price -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-1">
+        <div>
+          <label class="block text-[11px] font-bold uppercase tracking-wider mb-1.5" style="color: var(--text-muted);">Hair Type</label>
+          <select id="filter-hair-type" class="w-full px-3 py-2 rounded-xl text-sm outline-none cursor-pointer" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);">
+            <option value="ALL">All Hair Types</option>
+            <option value="Straight">Straight</option>
+            <option value="Wavy">Wavy</option>
+            <option value="Curly">Curly</option>
+            <option value="Coily">Coily</option>
+            <option value="Damaged">Damaged</option>
+            <option value="Color-Treated">Color-Treated</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-[11px] font-bold uppercase tracking-wider mb-1.5" style="color: var(--text-muted);">Hair Concern</label>
+          <select id="filter-concern" class="w-full px-3 py-2 rounded-xl text-sm outline-none cursor-pointer" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);">
+            <option value="ALL">All Concerns</option>
+            <option value="Frizz">Frizz Control</option>
+            <option value="Hair Fall">Hair Fall Defense</option>
+            <option value="Dandruff">Scalp &amp; Dandruff Care</option>
+            <option value="Dryness">Deep Dryness &amp; Hydration</option>
+            <option value="Volume">Root Lift &amp; Volume</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-[11px] font-bold uppercase tracking-wider mb-1.5" style="color: var(--text-muted);">Audience</label>
+          <select id="filter-gender" class="w-full px-3 py-2 rounded-xl text-sm outline-none cursor-pointer" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);">
+            <option value="ALL">All (Unisex / Women / Men)</option>
+            <option value="Women">Women</option>
+            <option value="Men">Men</option>
+          </select>
+        </div>
+
+        <div>
+          <div class="flex items-center justify-between mb-1.5">
+            <label class="text-[11px] font-bold uppercase tracking-wider" style="color: var(--text-muted);">Max Price</label>
+            <span id="price-range-label" class="text-xs font-bold" style="color: var(--accent);">Up to $250</span>
+          </div>
+          <input id="filter-max-price" type="range" min="15" max="250" step="5" value="250" class="w-full accent-[var(--accent)] cursor-pointer mt-1" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Results Summary & Top Pagination -->
+    <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+      <div class="text-sm" style="color: var(--text-secondary);">
+        Showing <strong id="showing-range" style="color: var(--text-primary);">1–50</strong> of <strong id="total-matching-count" style="color: var(--text-primary);">5,000</strong> products (50 per page)
+      </div>
+      <div id="pagination-top" class="flex items-center gap-1.5 flex-wrap"></div>
+    </div>
+
+    <!-- Product Grid (50 items per page) -->
+    <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4">
+      <!-- Populated dynamically -->
+    </div>
+
+    <!-- Bottom Pagination Bar -->
+    <div id="pagination-bottom" class="mt-8 pt-6 flex flex-wrap items-center justify-between gap-4" style="border-top: 1px solid var(--border-color);">
+      <!-- Populated dynamically -->
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer style="background-color: var(--bg-secondary); border-top: 1px solid var(--border-color);" class="mt-12 py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs" style="color: var(--text-secondary);">
+      <div class="flex items-center gap-2.5">
+        <span class="font-serif-luxury text-lg font-bold tracking-[0.16em]" style="color: var(--text-primary);">VELOURA HAIR</span>
+        <span>•</span>
+        <span>Catalog ID: <strong>VLR-5000</strong> (VLR-0001 – VLR-5000)</span>
+      </div>
+      <div>Curated Salon &amp; Botanical Formulations • Demo Storefront</div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- PRODUCT DETAIL MODAL (5 ZOOMABLE IMAGES, VIDEO + AUDIO, TABS)         -->
+  <!-- ===================================================================== -->
+  <div id="product-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-black/70 backdrop-blur-sm overflow-y-auto">
+    <div class="veloura-card rounded-3xl w-full max-w-5xl max-h-[92vh] overflow-y-auto relative my-auto">
+      <button id="close-product-modal" aria-label="Close product modal" class="sticky top-4 float-right mr-4 mt-4 z-20 w-10 h-10 rounded-full flex items-center justify-center veloura-elevated font-bold cursor-pointer shadow-md">✕</button>
+
+      <div id="product-modal-content" class="p-5 sm:p-8 grid lg:grid-cols-12 gap-7">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- SLIDE-OUT SHOPPING BAG DRAWER                                         -->
+  <!-- ===================================================================== -->
+  <div id="cart-drawer-backdrop" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-xs">
+    <aside id="cart-drawer" class="fixed right-0 top-0 bottom-0 w-full max-w-md flex flex-col shadow-2xl translate-x-full transition-transform duration-300" style="background-color: var(--bg-primary); border-left: 1px solid var(--border-color);">
+      <div class="p-5 flex items-center justify-between" style="border-bottom: 1px solid var(--border-color);">
+        <div>
+          <h3 class="font-serif-luxury text-2xl font-bold">Your Veloura Bag</h3>
+          <p class="text-xs" style="color: var(--text-muted);">Catalog VLR-5000 • Complimentary insured shipping over $120</p>
+        </div>
+        <button id="close-cart-btn" class="w-9 h-9 rounded-full veloura-elevated flex items-center justify-center font-bold cursor-pointer">✕</button>
+      </div>
+
+      <div id="cart-items-container" class="flex-1 overflow-y-auto p-5 space-y-3.5">
+        <!-- Populated dynamically -->
+      </div>
+
+      <div class="p-5 space-y-4" style="background-color: var(--bg-secondary); border-top: 1px solid var(--border-color);">
+        <!-- Promo Code Box -->
+        <div>
+          <label class="block text-[11px] font-bold uppercase tracking-wider mb-1.5" style="color: var(--text-muted);">Promo Code (Try VELOURA15 or VLR20)</label>
+          <div class="flex gap-2">
+            <input id="promo-code-input" type="text" placeholder="Enter promo code" class="flex-1 px-3.5 py-2 rounded-xl text-sm uppercase outline-none" style="background-color: var(--bg-card); border: 1px solid var(--border-color); color: var(--text-primary);" />
+            <button id="apply-promo-btn" class="px-4 py-2 rounded-xl text-xs font-bold veloura-elevated cursor-pointer">Apply</button>
+          </div>
+          <p id="promo-status-msg" class="text-xs mt-1.5 font-medium" style="color: var(--accent);"></p>
+        </div>
+
+        <!-- Totals Breakdown -->
+        <div class="space-y-1.5 text-sm">
+          <div class="flex justify-between" style="color: var(--text-secondary);">
+            <span>Subtotal</span>
+            <span id="cart-subtotal">$0.00</span>
+          </div>
+          <div class="flex justify-between" style="color: var(--accent);">
+            <span>Promo Discount</span>
+            <span id="cart-discount">-$0.00</span>
+          </div>
+          <div class="flex justify-between" style="color: var(--text-secondary);">
+            <span>Estimated Tax (8%)</span>
+            <span id="cart-tax">$0.00</span>
+          </div>
+          <div class="flex justify-between" style="color: var(--text-secondary);">
+            <span>Shipping</span>
+            <span id="cart-shipping">$0.00</span>
+          </div>
+          <div class="flex justify-between text-base font-bold pt-2" style="border-top: 1px solid var(--border-color);">
+            <span>Total</span>
+            <span id="cart-total">$0.00</span>
+          </div>
+        </div>
+
+        <button id="open-checkout-btn" class="w-full py-3.5 rounded-xl font-bold text-sm veloura-accent-btn cursor-pointer shadow-md disabled:opacity-40 disabled:cursor-not-allowed">
+          Proceed to Card Checkout
+        </button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- STRIPE-STYLE CARD CHECKOUT MODAL                                      -->
+  <!-- ===================================================================== -->
+  <div id="checkout-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/70 backdrop-blur-sm overflow-y-auto">
+    <div class="veloura-card rounded-3xl w-full max-w-lg p-6 sm:p-7 relative my-auto">
+      <div class="flex items-center justify-between mb-4">
+        <div>
+          <span class="text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-full" style="background-color: var(--accent-soft); color: var(--accent);">Encrypted Card Checkout • Demo Mode</span>
+          <h3 class="font-serif-luxury text-2xl font-bold mt-1.5">Complete Your Order</h3>
+        </div>
+        <button id="close-checkout-modal" class="w-9 h-9 rounded-full veloura-elevated flex items-center justify-center font-bold cursor-pointer">✕</button>
+      </div>
+
+      <!-- Test Card Autofill Buttons -->
+      <div class="p-3 rounded-2xl mb-4 veloura-elevated">
+        <div class="text-[11px] font-bold uppercase tracking-wider mb-2" style="color: var(--text-muted);">Instant Test Card Autofill (Visa / Mastercard / Amex)</div>
+        <div class="flex flex-wrap gap-2">
+          <button type="button" data-test-card="visa" class="px-3 py-1.5 rounded-lg text-xs font-semibold veloura-card cursor-pointer">Visa •••• 4242</button>
+          <button type="button" data-test-card="mastercard" class="px-3 py-1.5 rounded-lg text-xs font-semibold veloura-card cursor-pointer">Mastercard •••• 5555</button>
+          <button type="button" data-test-card="amex" class="px-3 py-1.5 rounded-lg text-xs font-semibold veloura-card cursor-pointer">Amex •••• 0005</button>
+        </div>
+      </div>
+
+      <form id="checkout-form" class="space-y-3.5">
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold mb-1">Full Name</label>
+            <input id="checkout-name" type="text" required placeholder="Camille Laurent" class="w-full px-3.5 py-2.5 rounded-xl text-sm outline-none" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold mb-1">Email for Digital Receipt</label>
+            <input id="checkout-email" type="email" required placeholder="camille@velourahair.example" class="w-full px-3.5 py-2.5 rounded-xl text-sm outline-none" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold mb-1">Shipping Address</label>
+          <input id="checkout-address" type="text" required placeholder="742 Evergreen Salon Blvd, Suite 4B" class="w-full px-3.5 py-2.5 rounded-xl text-sm outline-none" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);" />
+        </div>
+
+        <div>
+          <div class="flex items-center justify-between mb-1">
+            <label class="text-xs font-semibold">Card Number</label>
+            <span id="detected-card-brand" class="text-xs font-bold" style="color: var(--accent);">CARD</span>
+          </div>
+          <input id="checkout-card-number" type="text" required maxlength="19" placeholder="1234 5678 9012 3456" class="w-full px-3.5 py-2.5 rounded-xl text-sm font-mono outline-none" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);" />
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold mb-1">Expiry (MM/YY)</label>
+            <input id="checkout-expiry" type="text" required maxlength="5" placeholder="08/29" class="w-full px-3.5 py-2.5 rounded-xl text-sm font-mono outline-none" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold mb-1">CVC</label>
+            <input id="checkout-cvc" type="text" required maxlength="4" placeholder="842" class="w-full px-3.5 py-2.5 rounded-xl text-sm font-mono outline-none" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);" />
+          </div>
+        </div>
+
+        <p id="checkout-error-msg" class="text-xs font-semibold text-red-500 hidden"></p>
+
+        <div class="pt-2 flex items-center justify-between text-sm font-bold">
+          <span>Amount Due Today</span>
+          <span id="checkout-due-amount" class="text-lg" style="color: var(--accent);">$0.00</span>
+        </div>
+
+        <button type="submit" id="submit-payment-btn" class="w-full py-3.5 rounded-xl font-bold text-sm veloura-accent-btn cursor-pointer shadow-md">
+          Pay &amp; Generate Receipt
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- DIGITAL RECEIPT & ORDER HISTORY MODAL                                 -->
+  <!-- ===================================================================== -->
+  <div id="orders-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/70 backdrop-blur-sm overflow-y-auto">
+    <div class="veloura-card rounded-3xl w-full max-w-2xl max-h-[90vh] overflow-y-auto p-6 sm:p-7 relative my-auto">
+      <div class="flex items-center justify-between mb-4">
+        <h3 class="font-serif-luxury text-2xl sm:text-3xl font-bold">Digital Receipts &amp; Order History</h3>
+        <button id="close-orders-modal" class="w-9 h-9 rounded-full veloura-elevated flex items-center justify-center font-bold cursor-pointer">✕</button>
+      </div>
+
+      <div id="receipt-print-area" class="space-y-4">
+        <!-- Populated dynamically -->
+      </div>
+
+      <div class="mt-5 flex flex-wrap justify-end gap-2.5">
+        <button id="print-receipt-btn" class="px-4 py-2.5 rounded-xl text-xs font-bold veloura-elevated cursor-pointer">Print / Save PDF Receipt</button>
+        <button id="done-orders-btn" class="px-5 py-2.5 rounded-xl text-xs font-bold veloura-accent-btn cursor-pointer">Continue Shopping</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =======================================================================
+    // 1. CATEGORIES, TAXONOMY & CURATED BEAUTY MEDIA (WITH CLEAN FALLBACKS)
+    // =======================================================================
+    const CATEGORIES = [
+      {
+        id: 'Shampoos & Cleansers',
+        short: 'Shampoos',
+        desc: 'Sulfate-free, clarifying, anti-hair fall, scalp detox & purple toning',
+        subtypes: ['Sulfate-Free Bath', 'Clarifying Detox', 'Anti-Hair Fall Wash', 'Scalp Purifying Cleanser', 'Violet Toning Wash']
+      },
+      {
+        id: 'Conditioners & Hair Masks',
+        short: 'Conditioners & Masks',
+        desc: 'Deep hydration masks, keratin repair, leave-in conditioners & bond builders',
+        subtypes: ['Deep Hydration Mask', 'Keratin Repair Masque', 'Silk Leave-In Mist', 'Molecular Bond Builder', 'Ceramide Balm']
+      },
+      {
+        id: 'Hair Oils & Scalp Serums',
+        short: 'Oils & Serums',
+        desc: 'Rosemary growth serums, argan oil elixirs, peptide scalp drops & anti-frizz gloss',
+        subtypes: ['Rosemary Density Serum', 'Golden Argan Elixir', 'Peptide Scalp Drops', 'Glass Anti-Frizz Oil', 'Camellia Shine Nectar']
+      },
+      {
+        id: 'Styling & Texture',
+        short: 'Styling & Texture',
+        desc: 'Sea salt sprays, curl defining creams, matte clays, heat protectants & hold mists',
+        subtypes: ['Mineral Sea Salt Spray', 'Curl Defining Soufflé', 'Matte Sculpting Clay', 'Thermal Shield Mist', 'Flexible Satin Hairspray']
+      },
+      {
+        id: 'Modern Hair Tools & Devices',
+        short: 'Hair Tools',
+        desc: 'Ionic high-speed dryers, ceramic flat irons, automated curling wands & LED scalp massagers',
+        subtypes: ['Plasma Ionic Dryer', 'Titanium Glide Styler', 'Auto-Spiral Curling Wand', 'Red-LED Scalp Massager', 'Precision Hot Brush']
+      },
+      {
+        id: 'Hair Color & Extensions',
+        short: 'Color & Extensions',
+        desc: 'Ammonia-free gloss tints, temporary color waxes, seamless clip-in extensions & wigs',
+        subtypes: ['Demi Ammonia-Free Gloss', 'Botanical Color Wax', 'Seamless Halo Extensions', 'Lace-Front Atelier Wig', 'Root Touch-Up Veil']
+      }
+    ];
+
+    const HAIR_TYPES = ['Straight', 'Wavy', 'Curly', 'Coily', 'Damaged', 'Color-Treated'];
+    const HAIR_CONCERNS = ['Frizz', 'Hair Fall', 'Dandruff', 'Dryness', 'Volume'];
+    const AUDIENCES = ['Women', 'Men', 'Unisex'];
+
+    const ADJECTIVES = [
+      'Velvet', 'Luminous', 'Botanical', 'Crystalline', 'Aurelia', 'Sovereign',
+      'Pure', 'Cloud', 'Mirage', 'Nocturne', 'Solaris', 'Dewdrop', 'Prismatic',
+      'Silk', 'Atelier', 'Zenith', 'Nectar', 'Sculpt', 'Oasis', 'Radiant'
+    ];
+
+    const KEY_INGREDIENTS = [
+      { name: 'Biotin (Vitamin B7)', role: 'Supports keratin infrastructure and strengthens brittle strands from root to tip.' },
+      { name: 'Cold-Pressed Rosemary Leaf', role: 'Energizes scalp micro-circulation and promotes fuller-looking density.' },
+      { name: 'Moroccan Argan Oil', role: 'Rich in tocopherols and omega fatty acids to smooth cuticles and lock in luminosity.' },
+      { name: 'Multi-Weight Hyaluronic Acid', role: 'Binds moisture along the cortex to relieve dryness without weighing hair down.' },
+      { name: 'Hydrolyzed Silk & Keratin', role: 'Rebuilds stressed fiber bridges in damaged, heat-styled, or color-treated hair.' },
+      { name: 'Copper & Tri-Peptides', role: 'Targets follicular vitality and balances scalp comfort.' }
+    ];
+
+    // Curated beauty/hair/salon photography URLs with guaranteed SVG fallback artwork
+    const CURATED_PHOTOS = [
+      'https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=800',
+      'https://images.pexels.com/photos/3738341/pexels-photo-3738341.jpeg?auto=compress&cs=tinysrgb&w=800',
+      'https://images.pexels.com/photos/3992874/pexels-photo-3992874.jpeg?auto=compress&cs=tinysrgb&w=800',
+      'https://images.pexels.com/photos/3993468/pexels-photo-3993468.jpeg?auto=compress&cs=tinysrgb&w=800',
+      'https://images.pexels.com/photos/3738355/pexels-photo-3738355.jpeg?auto=compress&cs=tinysrgb&w=800',
+      'https://images.pexels.com/photos/3997379/pexels-photo-3997379.jpeg?auto=compress&cs=tinysrgb&w=800',
+      'https://images.pexels.com/photos/3373716/pexels-photo-3373716.jpeg?auto=compress&cs=tinysrgb&w=800',
+      'https://images.pexels.com/photos/3065209/pexels-photo-3065209.jpeg?auto=compress&cs=tinysrgb&w=800',
+      'https://images.pexels.com/photos/3993299/pexels-photo-3993299.jpeg?auto=compress&cs=tinysrgb&w=800',
+      'https://images.pexels.com/photos/4465124/pexels-photo-4465124.jpeg?auto=compress&cs=tinysrgb&w=800'
+    ];
+
+    function createFallbackSvgDataUrl(label, angleIndex) {
+      const palettes = [
+        ['#2c241d', '#d4af6a', '#f7f3eb'],
+        ['#1c1816', '#dfa085', '#f6efe9'],
+        ['#1b3828', '#86b596', '#f3f7f4'],
+        ['#181a34', '#c5c9e8', '#f2effc'],
+        ['#3b1e0e', '#d9823b', '#fbf3e6']
+      ];
+      const [bg, accent, fg] = palettes[angleIndex % palettes.length];
+      const safeLabel = String(label || 'VELOURA').replace(/[<>&"]/g, '').slice(0, 26);
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+        <rect width="600" height="600" fill="${bg}"/>
+        <circle cx="300" cy="265" r="140" fill="none" stroke="${accent}" stroke-width="2" opacity="0.45"/>
+        <path d="M300 135 C300 135 215 245 215 315 C215 365 253 402 300 402 C347 402 385 365 385 315 C385 245 300 135 300 135 Z" fill="${accent}" opacity="0.18" stroke="${accent}" stroke-width="3"/>
+        <text x="300" y="458" text-anchor="middle" fill="${accent}" font-family="Georgia, serif" font-size="22" letter-spacing="5">VELOURA HAIR</text>
+        <text x="300" y="492" text-anchor="middle" fill="${fg}" font-family="sans-serif" font-size="16" opacity="0.85">${safeLabel}</text>
+      </svg>`;
+      return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+    }
+
+    function attachSmartFallback(imgEl, label, angleIndex) {
+      if (!imgEl) return;
+      imgEl.addEventListener('error', function onImgError() {
+        imgEl.removeEventListener('error', onImgError);
+        imgEl.src = createFallbackSvgDataUrl(label, angleIndex);
+      });
+    }
+
+    // =======================================================================
+    // 2. DETERMINISTIC 5,000-PRODUCT CATALOG ENGINE (VLR-0001 TO VLR-5000)
+    // =======================================================================
+    const TOTAL_PRODUCTS = 5000;
+    const ITEMS_PER_PAGE = 50;
+
+    function getProductByIndex(indexZeroBased) {
+      const num = indexZeroBased + 1;
+      const sku = 'VLR-' + String(num).padStart(4, '0');
+      const categoryObj = CATEGORIES[indexZeroBased % CATEGORIES.length];
+      const subtype = categoryObj.subtypes[Math.floor(indexZeroBased / CATEGORIES.length) % categoryObj.subtypes.length];
+      const adj = ADJECTIVES[(num * 7 + Math.floor(num / 13)) % ADJECTIVES.length];
+      const name = `${adj} ${subtype} No. ${((num * 19) % 98) + 1}`;
+
+      const hairType = HAIR_TYPES[(num * 3 + Math.floor(num / 7)) % HAIR_TYPES.length];
+      const concern = HAIR_CONCERNS[(num * 5 + Math.floor(num / 11)) % HAIR_CONCERNS.length];
+      const audience = AUDIENCES[(num * 2) % AUDIENCES.length];
+
+      const ing1 = KEY_INGREDIENTS[num % KEY_INGREDIENTS.length];
+      const ing2 = KEY_INGREDIENTS[(num + 2) % KEY_INGREDIENTS.length];
+      const ing3 = KEY_INGREDIENTS[(num + 4) % KEY_INGREDIENTS.length];
+
+      // Price calibrated by category ($18 - $245)
+      const isTool = categoryObj.id === 'Modern Hair Tools & Devices';
+      const isExtension = categoryObj.id === 'Hair Color & Extensions';
+      let basePrice;
+      if (isTool) {
+        basePrice = 85 + ((num * 13) % 160);
+      } else if (isExtension) {
+        basePrice = 48 + ((num * 11) % 142);
+      } else {
+        basePrice = 18 + ((num * 7) % 77);
+      }
+      const price = Number((basePrice + 0.5).toFixed(2));
+      const rating = Number((4.3 + ((num * 17) % 7) * 0.1).toFixed(1));
+      const reviewsCount = 24 + ((num * 37) % 480);
+
+      const angleLabels = [
+        'Product Front',
+        'Texture Swatch',
+        'Ingredient Close-Up',
+        'Salon Styling Result',
+        'Lifestyle View'
+      ];
+
+      const gallery = angleLabels.map((angleTitle, idx) => {
+        const photoUrl = CURATED_PHOTOS[(num + idx * 2) % CURATED_PHOTOS.length];
+        return {
+          title: angleTitle,
+          src: photoUrl,
+          fallback: createFallbackSvgDataUrl(`${sku} • ${angleTitle}`, num + idx)
+        };
+      });
+
+      return {
+        id: num,
+        sku,
+        name,
+        category: categoryObj.id,
+        categoryShort: categoryObj.short,
+        subtype,
+        hairType,
+        concern,
+        audience,
+        price,
+        rating,
+        reviewsCount,
+        gallery,
+        ingredients: [ing1, ing2, ing3],
+        summary: `Formulated under Catalog ID ${sku} for ${hairType.toLowerCase()} hair seeking ${concern.toLowerCase()} support. Engineered for ${audience.toLowerCase()} daily and salon styling rituals.`,
+        howToUse: [
+          `Dispense an appropriate amount of ${name} onto damp or dry hair depending on desired finish.`,
+          `Distribute evenly from mid-lengths to ends, focusing where ${concern.toLowerCase()} and ${hairType.toLowerCase()} texture need extra care.`,
+          `Style as desired or leave in for continuous shine, slip, and manageable softness.`
+        ]
+      };
+    }
+
+    // Build lightweight index metadata for instant filtering across all 5,000 items
+    const CATALOG_INDEX = Array.from({ length: TOTAL_PRODUCTS }, (_, i) => {
+      const p = getProductByIndex(i);
+      return {
+        index: i,
+        id: p.id,
+        sku: p.sku,
+        name: p.name,
+        category: p.category,
+        hairType: p.hairType,
+        concern: p.concern,
+        audience: p.audience,
+        price: p.price,
+        rating: p.rating,
+        searchBlob: `${p.sku} ${p.name} ${p.category} ${p.subtype} ${p.hairType} ${p.concern} ${p.audience} ${p.ingredients.map(x => x.name).join(' ')}`.toLowerCase()
+      };
+    });
+
+    // =======================================================================
+    // 3. APPLICATION STATE & PERSISTENCE
+    // =======================================================================
+    const STORAGE_KEYS = {
+      theme: 'veloura_vlr5000_theme',
+      cart: 'veloura_vlr5000_cart',
+      orders: 'veloura_vlr5000_orders',
+      promo: 'veloura_vlr5000_promo'
+    };
+
+    const state = {
+      theme: localStorage.getItem(STORAGE_KEYS.theme) || 'silk-ivory',
+      category: 'ALL',
+      hairType: 'ALL',
+      concern: 'ALL',
+      gender: 'ALL',
+      maxPrice: 250,
+      search: '',
+      sort: 'sku-asc',
+      page: 1,
+      cart: [],
+      orders: [],
+      promoCode: localStorage.getItem(STORAGE_KEYS.promo) || '',
+      activeModalProduct: null,
+      activeGalleryIndex: 0,
+      activeModalTab: 'overview',
+      zoomActive: false,
+      zoomOrigin: { x: 50, y: 50 }
+    };
+
+    try {
+      const savedCart = JSON.parse(localStorage.getItem(STORAGE_KEYS.cart) || '[]');
+      if (Array.isArray(savedCart)) state.cart = savedCart;
+    } catch (_) { state.cart = []; }
+
+    try {
+      const savedOrders = JSON.parse(localStorage.getItem(STORAGE_KEYS.orders) || '[]');
+      if (Array.isArray(savedOrders)) state.orders = savedOrders;
+    } catch (_) { state.orders = []; }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEYS.theme, state.theme);
+        localStorage.setItem(STORAGE_KEYS.cart, JSON.stringify(state.cart));
+        localStorage.setItem(STORAGE_KEYS.orders, JSON.stringify(state.orders));
+        localStorage.setItem(STORAGE_KEYS.promo, state.promoCode);
+      } catch (_) {}
+    }
+
+    // =======================================================================
+    // 4. 5-THEME SWITCHER
+    // =======================================================================
+    function applyTheme(themeId) {
+      state.theme = themeId;
+      document.documentElement.setAttribute('data-theme', themeId);
+      saveState();
+
+      document.querySelectorAll('[data-theme-btn]').forEach((btn) => {
+        const active = btn.getAttribute('data-theme-btn') === themeId;
+        btn.style.backgroundColor = active ? 'var(--accent)' : 'transparent';
+        btn.style.color = active ? 'var(--accent-contrast)' : 'var(--text-secondary)';
+        btn.style.fontWeight = active ? '700' : '500';
+      });
+    }
+
+    // =======================================================================
+    // 5. WEB AUDIO API AMBIENT SPA / SALON SOUNDSCAPE SYNTHESIZER
+    // =======================================================================
+    const salonAudio = {
+      ctx: null,
+      masterGain: null,
+      intervalId: null,
+      playing: false,
+
+      start() {
+        try {
+          if (!this.ctx) {
+            const AudioCtx = window.AudioContext || window.webkitAudioContext;
+            this.ctx = new AudioCtx();
+            this.masterGain = this.ctx.createGain();
+            this.masterGain.gain.setValueAtTime(0.08, this.ctx.currentTime);
+            this.masterGain.connect(this.ctx.destination);
+          }
+          if (this.ctx.state === 'suspended') {
+            this.ctx.resume();
+          }
+          this.playing = true;
+          this.updateIndicator();
+          if (this.intervalId) clearInterval(this.intervalId);
+          const chordNotes = [261.63, 329.63, 392.00, 493.88, 587.33]; // Cmaj9 peaceful salon pad
+          let step = 0;
+          const playSoftTone = () => {
+            if (!this.playing || !this.ctx) return;
+            const now = this.ctx.currentTime;
+            const osc = this.ctx.createOscillator();
+            const env = this.ctx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(chordNotes[step % chordNotes.length], now);
+            env.gain.setValueAtTime(0.0001, now);
+            env.gain.exponentialRampToValueAtTime(0.45, now + 0.7);
+            env.gain.exponentialRampToValueAtTime(0.0001, now + 3.4);
+            osc.connect(env);
+            env.connect(this.masterGain);
+            osc.start(now);
+            osc.stop(now + 3.5);
+            step++;
+          };
+          playSoftTone();
+          this.intervalId = setInterval(playSoftTone, 2400);
+        } catch (_) {
+          this.playing = false;
+          this.updateIndicator();
+        }
+      },
+
+      stop() {
+        this.playing = false;
+        if (this.intervalId) {
+          clearInterval(this.intervalId);
+          this.intervalId = null;
+        }
+        this.updateIndicator();
+      },
+
+      toggle() {
+        if (this.playing) this.stop();
+        else this.start();
+      },
+
+      updateIndicator() {
+        const btn = document.getElementById('toggle-salon-audio-btn');
+        const label = document.getElementById('salon-audio-label');
+        const eq = document.getElementById('salon-audio-eq');
+        if (!btn || !label || !eq) return;
+        label.textContent = this.playing ? 'Salon Audio: On' : 'Salon Audio: Muted';
+        if (this.playing) eq.classList.remove('paused-wave');
+        else eq.classList.add('paused-wave');
+      }
+    };
+
+    // =======================================================================
+    // 6. CATEGORIES, FILTERING & 50-ITEM PAGINATION
+    // =======================================================================
+    function renderCategories() {
+      const grid = document.getElementById('category-grid');
+      const clearBtn = document.getElementById('clear-category-btn');
+      clearBtn.classList.toggle('hidden', state.category === 'ALL');
+
+      grid.innerHTML = CATEGORIES.map((cat) => {
+        const isSelected = state.category === cat.id;
+        return `
+          <button type="button" data-category-card="${cat.id}" class="text-left p-4 rounded-2xl veloura-card cursor-pointer flex flex-col justify-between gap-2" style="${isSelected ? 'border-color: var(--accent); background-color: var(--accent-soft);' : ''}">
+            <div>
+              <div class="text-xs font-bold uppercase tracking-wider mb-1" style="color: var(--accent);">${cat.short}</div>
+              <div class="font-serif-luxury text-lg font-bold leading-snug">${cat.id}</div>
+            </div>
+            <p class="text-xs line-clamp-2" style="color: var(--text-secondary);">${cat.desc}</p>
+          </button>
+        `;
+      }).join('');
+
+      grid.querySelectorAll('[data-category-card]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const picked = btn.getAttribute('data-category-card');
+          state.category = state.category === picked ? 'ALL' : picked;
+          state.page = 1;
+          renderCategories();
+          renderCatalog();
+        });
+      });
+    }
+
+    function getFilteredIndices() {
+      const q = state.search.trim().toLowerCase();
+      const filtered = CATALOG_INDEX.filter((item) => {
+        if (state.category !== 'ALL' && item.category !== state.category) return false;
+        if (state.hairType !== 'ALL' && item.hairType !== state.hairType) return false;
+        if (state.concern !== 'ALL' && item.concern !== state.concern) return false;
+        if (state.gender !== 'ALL' && item.audience !== state.gender && item.audience !== 'Unisex') return false;
+        if (item.price > state.maxPrice) return false;
+        if (q && !item.searchBlob.includes(q)) return false;
+        return true;
+      });
+
+      if (state.sort === 'price-asc') {
+        filtered.sort((a, b) => a.price - b.price || a.id - b.id);
+      } else if (state.sort === 'price-desc') {
+        filtered.sort((a, b) => b.price - a.price || a.id - b.id);
+      } else if (state.sort === 'rating-desc') {
+        filtered.sort((a, b) => b.rating - a.rating || a.id - b.id);
+      } else {
+        filtered.sort((a, b) => a.id - b.id);
+      }
+
+      return filtered;
+    }
+
+    function buildPaginationControls(totalPages, currentPage) {
+      if (totalPages <= 1) return '';
+      const pages = new Set([1, totalPages, currentPage - 2, currentPage - 1, currentPage, currentPage + 1, currentPage + 2]);
+      const sorted = Array.from(pages).filter((p) => p >= 1 && p <= totalPages).sort((a, b) => a - b);
+
+      let html = `<button data-page="${Math.max(1, currentPage - 1)}" ${currentPage === 1 ? 'disabled' : ''} class="px-2.5 py-1.5 rounded-lg text-xs font-bold veloura-elevated cursor-pointer disabled:opacity-40">Prev</button>`;
+      let prev = 0;
+      for (const p of sorted) {
+        if (prev && p - prev > 1) {
+          html += `<span class="px-1.5 text-xs" style="color: var(--text-muted);">…</span>`;
+        }
+        const active = p === currentPage;
+        html += `<button data-page="${p}" class="min-w-[32px] px-2.5 py-1.5 rounded-lg text-xs font-bold cursor-pointer ${active ? 'veloura-accent-btn' : 'veloura-elevated'}">${p}</button>`;
+        prev = p;
+      }
+      html += `<button data-page="${Math.min(totalPages, currentPage + 1)}" ${currentPage === totalPages ? 'disabled' : ''} class="px-2.5 py-1.5 rounded-lg text-xs font-bold veloura-elevated cursor-pointer disabled:opacity-40">Next</button>`;
+      return html;
+    }
+
+    function renderCatalog() {
+      const filtered = getFilteredIndices();
+      const totalMatching = filtered.length;
+      const totalPages = Math.max(1, Math.ceil(totalMatching / ITEMS_PER_PAGE));
+      if (state.page > totalPages) state.page = totalPages;
+
+      const startIdx = (state.page - 1) * ITEMS_PER_PAGE;
+      const endIdx = Math.min(totalMatching, startIdx + ITEMS_PER_PAGE);
+      const pageSlice = filtered.slice(startIdx, endIdx);
+
+      document.getElementById('total-matching-count').textContent = totalMatching.toLocaleString();
+      document.getElementById('showing-range').textContent = totalMatching === 0 ? '0' : `${startIdx + 1}–${endIdx}`;
+
+      const grid = document.getElementById('product-grid');
+      if (pageSlice.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full veloura-card rounded-2xl p-10 text-center space-y-3">
+            <div class="font-serif-luxury text-2xl font-bold">No matching VLR-5000 items</div>
+            <p class="text-sm" style="color: var(--text-secondary);">Try broadening your search query, hair concern, or price filter.</p>
+            <button id="empty-reset-btn" class="px-5 py-2.5 rounded-full text-xs font-bold veloura-accent-btn cursor-pointer">Reset All Filters</button>
+          </div>
+        `;
+        document.getElementById('empty-reset-btn')?.addEventListener('click', resetAllFilters);
+      } else {
+        grid.innerHTML = pageSlice.map((meta) => {
+          const prod = getProductByIndex(meta.index);
+          const primaryImg = prod.gallery[0];
+          return `
+            <article class="veloura-card rounded-2xl overflow-hidden flex flex-col justify-between group">
+              <div>
+                <div class="aspect-square relative overflow-hidden cursor-pointer" style="background-color: var(--bg-elevated);" onclick="openProductDetail(${prod.id})">
+                  <img src="${primaryImg.src}" data-fallback="${primaryImg.fallback}" alt="${prod.name}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 duration-500 product-card-img" />
+                  <span class="absolute top-2.5 left-2.5 px-2 py-0.5 rounded-md text-[10px] font-mono font-bold veloura-glass">${prod.sku}</span>
+                  <span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-md text-[10px] font-bold" style="background-color: var(--accent-soft); color: var(--accent);">★ ${prod.rating}</span>
+                </div>
+
+                <div class="p-3.5 space-y-1.5">
+                  <div class="text-[10px] font-bold uppercase tracking-wider" style="color: var(--accent);">${prod.categoryShort}</div>
+                  <h3 onclick="openProductDetail(${prod.id})" class="font-serif-luxury text-lg font-bold leading-snug cursor-pointer hover:underline line-clamp-1">${prod.name}</h3>
+                  <div class="flex flex-wrap gap-1 pt-0.5">
+                    <span class="text-[10px] px-2 py-0.5 rounded-full veloura-elevated">${prod.hairType}</span>
+                    <span class="text-[10px] px-2 py-0.5 rounded-full veloura-elevated">${prod.concern}</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="px-3.5 pb-3.5 pt-2 flex items-center justify-between gap-2" style="border-top: 1px solid var(--border-color);">
+                <span class="text-base font-bold">$${prod.price.toFixed(2)}</span>
+                <div class="flex items-center gap-1.5">
+                  <button onclick="openProductDetail(${prod.id})" class="px-2.5 py-1.5 rounded-lg text-[11px] font-semibold veloura-elevated cursor-pointer">Details</button>
+                  <button onclick="addToCart(${prod.id}, 1)" class="px-3 py-1.5 rounded-lg text-[11px] font-bold veloura-accent-btn cursor-pointer">+ Bag</button>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        grid.querySelectorAll('.product-card-img').forEach((imgEl) => {
+          imgEl.addEventListener('error', function onErr() {
+            imgEl.removeEventListener('error', onErr);
+            imgEl.src = imgEl.getAttribute('data-fallback');
+          });
+        });
+      }
+
+      const topPag = document.getElementById('pagination-top');
+      const botPag = document.getElementById('pagination-bottom');
+      const controlsHtml = buildPaginationControls(totalPages, state.page);
+      topPag.innerHTML = controlsHtml;
+      botPag.innerHTML = `
+        <div class="text-xs font-medium" style="color: var(--text-secondary);">Page <strong>${state.page}</strong> of <strong>${totalPages}</strong></div>
+        <div class="flex items-center gap-1.5 flex-wrap">${controlsHtml}</div>
+      `;
+
+      document.querySelectorAll('[data-page]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const targetPage = Number(btn.getAttribute('data-page'));
+          if (targetPage >= 1 && targetPage <= totalPages && targetPage !== state.page) {
+            state.page = targetPage;
+            renderCatalog();
+            document.getElementById('catalog-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      });
+    }
+
+    function resetAllFilters() {
+      state.category = 'ALL';
+      state.hairType = 'ALL';
+      state.concern = 'ALL';
+      state.gender = 'ALL';
+      state.maxPrice = 250;
+      state.search = '';
+      state.sort = 'sku-asc';
+      state.page = 1;
+
+      document.getElementById('search-input').value = '';
+      document.getElementById('clear-search-btn').classList.add('hidden');
+      document.getElementById('filter-hair-type').value = 'ALL';
+      document.getElementById('filter-concern').value = 'ALL';
+      document.getElementById('filter-gender').value = 'ALL';
+      document.getElementById('filter-max-price').value = 250;
+      document.getElementById('price-range-label').textContent = 'Up to $250';
+      document.getElementById('sort-select').value = 'sku-asc';
+
+      renderCategories();
+      renderCatalog();
+    }
+
+    // =======================================================================
+    // 7. PRODUCT DETAIL MODAL (5 ZOOMABLE IMAGES, VIDEO + AUDIO, TABS)
+    // =======================================================================
+    function openProductDetail(productId) {
+      const idx = Math.max(0, Math.min(TOTAL_PRODUCTS - 1, Number(productId) - 1));
+      const product = getProductByIndex(idx);
+      state.activeModalProduct = product;
+      state.activeGalleryIndex = 0;
+      state.activeModalTab = 'overview';
+      state.zoomActive = false;
+
+      const modal = document.getElementById('product-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      renderProductModalContent();
+    }
+
+    function closeProductDetail() {
+      const modal = document.getElementById('product-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      state.activeModalProduct = null;
+    }
+
+    function renderProductModalContent() {
+      const p = state.activeModalProduct;
+      if (!p) return;
+      const activeSlide = p.gallery[state.activeGalleryIndex] || p.gallery[0];
+      const container = document.getElementById('product-modal-content');
+
+      const tabBodyHtml = (() => {
+        if (state.activeModalTab === 'ingredients') {
+          return `
+            <div class="space-y-3">
+              ${p.ingredients.map((ing) => `
+                <div class="p-3.5 rounded-xl veloura-elevated">
+                  <div class="text-sm font-bold" style="color: var(--accent);">${ing.name}</div>
+                  <p class="text-xs mt-1 leading-relaxed" style="color: var(--text-secondary);">${ing.role}</p>
+                </div>
+              `).join('')}
+            </div>
+          `;
+        }
+        if (state.activeModalTab === 'how-to-use') {
+          return `
+            <ol class="space-y-2.5 text-sm list-decimal list-inside" style="color: var(--text-secondary);">
+              ${p.howToUse.map((step) => `<li class="leading-relaxed">${step}</li>`).join('')}
+            </ol>
+          `;
+        }
+        return `
+          <p class="text-sm leading-relaxed" style="color: var(--text-secondary);">${p.summary}</p>
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 mt-4 text-xs">
+            <div class="p-3 rounded-xl veloura-elevated">
+              <div style="color: var(--text-muted);">Hair Type</div>
+              <div class="font-bold mt-0.5">${p.hairType}</div>
+            </div>
+            <div class="p-3 rounded-xl veloura-elevated">
+              <div style="color: var(--text-muted);">Primary Concern</div>
+              <div class="font-bold mt-0.5">${p.concern}</div>
+            </div>
+            <div class="p-3 rounded-xl veloura-elevated">
+              <div style="color: var(--text-muted);">Audience</div>
+              <div class="font-bold mt-0.5">${p.audience}</div>
+            </div>
+          </div>
+        `;
+      })();
+
+      container.innerHTML = `
+        <!-- Left Column: 5 Gallery Views with Click/Hover Zoom + Showcase Video/Audio -->
+        <div class="lg:col-span-6 space-y-4">
+          <div id="zoom-stage" class="aspect-square rounded-2xl overflow-hidden relative cursor-zoom-in select-none" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color);">
+            <img id="modal-main-img" src="${activeSlide.src}" alt="${p.name} - ${activeSlide.title}" class="w-full h-full object-cover transition-transform duration-200" style="transform: scale(${state.zoomActive ? 2.1 : 1}); transform-origin: ${state.zoomOrigin.x}% ${state.zoomOrigin.y}%;" />
+            <span class="absolute bottom-3 left-3 px-3 py-1 rounded-full text-xs font-semibold veloura-glass">
+              ${state.activeGalleryIndex + 1}/5 • ${activeSlide.title} (${state.zoomActive ? 'Click to Zoom Out' : 'Click to Zoom'})
+            </span>
+          </div>
+
+          <!-- 5 Angle Thumbnails -->
+          <div class="grid grid-cols-5 gap-2">
+            ${p.gallery.map((g, i) => {
+              const selected = i === state.activeGalleryIndex;
+              return `
+                <button type="button" data-gallery-idx="${i}" class="aspect-square rounded-xl overflow-hidden cursor-pointer relative" style="border: 2px solid ${selected ? 'var(--accent)' : 'var(--border-color)'};">
+                  <img src="${g.src}" alt="${g.title}" class="w-full h-full object-cover modal-thumb-img" data-fallback="${g.fallback}" />
+                </button>
+              `;
+            }).join('')}
+          </div>
+
+          <!-- Showcase Motion Preview & Ambient Salon Audio Player -->
+          <div class="p-4 rounded-2xl veloura-elevated space-y-3">
+            <div class="flex items-center justify-between gap-2 flex-wrap">
+              <div class="flex items-center gap-2">
+                <span class="inline-block w-2 h-2 rounded-full animate-ping" style="background-color: var(--accent);"></span>
+                <span class="text-xs font-bold uppercase tracking-wider">Veloura Motion &amp; Salon Soundscape</span>
+              </div>
+              <button id="toggle-salon-audio-btn" type="button" class="px-3 py-1.5 rounded-full text-xs font-bold veloura-card flex items-center gap-2 cursor-pointer">
+                <span id="salon-audio-eq" class="flex items-end gap-0.5 h-4 ${salonAudio.playing ? '' : 'paused-wave'}">
+                  <span class="sound-wave-bar w-1 rounded-full" style="background-color: var(--accent);"></span>
+                  <span class="sound-wave-bar w-1 rounded-full" style="background-color: var(--accent);"></span>
+                  <span class="sound-wave-bar w-1 rounded-full" style="background-color: var(--accent);"></span>
+                  <span class="sound-wave-bar w-1 rounded-full" style="background-color: var(--accent);"></span>
+                </span>
+                <span id="salon-audio-label">${salonAudio.playing ? 'Salon Audio: On' : 'Salon Audio: Muted'}</span>
+              </button>
+            </div>
+            <div class="relative h-28 rounded-xl overflow-hidden flex items-center justify-between px-4" style="background: linear-gradient(120deg, var(--bg-card), var(--accent-soft)); border: 1px solid var(--border-color);">
+              <div class="space-y-1 max-w-[70%]">
+                <div class="text-xs font-bold" style="color: var(--accent);">Atelier Movement Reel • ${p.sku}</div>
+                <p class="text-xs" style="color: var(--text-secondary);">Smooth cuticle slip, weightless bounce, and diffused light reflection on ${p.hairType.toLowerCase()} strands.</p>
+              </div>
+              <img src="${p.gallery[3].src}" alt="Motion preview frame" class="w-20 h-20 rounded-xl object-cover shadow modal-thumb-img" data-fallback="${p.gallery[3].fallback}" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Details, Tabs & Add to Bag -->
+        <div class="lg:col-span-6 flex flex-col justify-between space-y-5">
+          <div class="space-y-4">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-1 rounded-full text-xs font-mono font-bold" style="background-color: var(--accent-soft); color: var(--accent);">${p.sku}</span>
+              <span class="text-xs font-semibold" style="color: var(--text-secondary);">${p.category}</span>
+              <span class="text-xs font-bold ml-auto">★ ${p.rating} (${p.reviewsCount} reviews)</span>
+            </div>
+
+            <h2 class="font-serif-luxury text-3xl sm:text-4xl font-bold leading-tight">${p.name}</h2>
+            <div class="text-2xl font-bold" style="color: var(--accent);">$${p.price.toFixed(2)}</div>
+
+            <!-- Tabs: Overview, Key Ingredients, How-To-Use -->
+            <div class="flex gap-1.5 p-1 rounded-xl veloura-elevated">
+              <button type="button" data-modal-tab="overview" class="flex-1 py-2 rounded-lg text-xs font-bold cursor-pointer ${state.activeModalTab === 'overview' ? 'veloura-accent-btn' : ''}">Overview</button>
+              <button type="button" data-modal-tab="ingredients" class="flex-1 py-2 rounded-lg text-xs font-bold cursor-pointer ${state.activeModalTab === 'ingredients' ? 'veloura-accent-btn' : ''}">Key Ingredients</button>
+              <button type="button" data-modal-tab="how-to-use" class="flex-1 py-2 rounded-lg text-xs font-bold cursor-pointer ${state.activeModalTab === 'how-to-use' ? 'veloura-accent-btn' : ''}">How-To-Use</button>
+            </div>
+
+            <div class="min-h-[150px]">
+              ${tabBodyHtml}
+            </div>
+          </div>
+
+          <div class="pt-4 flex flex-col sm:flex-row gap-3" style="border-top: 1px solid var(--border-color);">
+            <button type="button" id="modal-add-to-bag-btn" class="flex-1 py-3.5 px-6 rounded-xl text-sm font-bold veloura-accent-btn cursor-pointer shadow-md">
+              Add to Bag — $${p.price.toFixed(2)}
+            </button>
+            <button type="button" id="modal-buy-now-btn" class="py-3.5 px-5 rounded-xl text-sm font-bold veloura-elevated cursor-pointer">
+              Instant Checkout
+            </button>
+          </div>
+        </div>
+      `;
+
+      // Attach image fallbacks
+      const mainImg = document.getElementById('modal-main-img');
+      attachSmartFallback(mainImg, `${p.sku} - ${activeSlide.title}`, state.activeGalleryIndex);
+      container.querySelectorAll('.modal-thumb-img').forEach((tImg, i) => {
+        tImg.addEventListener('error', function onTErr() {
+          tImg.removeEventListener('error', onTErr);
+          tImg.src = tImg.getAttribute('data-fallback');
+        });
+      });
+
+      // Zoom handlers
+      const zoomStage = document.getElementById('zoom-stage');
+      zoomStage.addEventListener('click', () => {
+        state.zoomActive = !state.zoomActive;
+        renderProductModalContent();
+      });
+      zoomStage.addEventListener('mousemove', (e) => {
+        if (!state.zoomActive) return;
+        const rect = zoomStage.getBoundingClientRect();
+        const x = Math.max(0, Math.min(100, ((e.clientX - rect.left) / rect.width) * 100));
+        const y = Math.max(0, Math.min(100, ((e.clientY - rect.top) / rect.height) * 100));
+        mainImg.style.transformOrigin = `${x}% ${y}%`;
+      });
+
+      // Thumbnail clicks
+      container.querySelectorAll('[data-gallery-idx]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.activeGalleryIndex = Number(btn.getAttribute('data-gallery-idx'));
+          state.zoomActive = false;
+          renderProductModalContent();
+        });
+      });
+
+      // Audio toggle
+      document.getElementById('toggle-salon-audio-btn')?.addEventListener('click', () => {
+        salonAudio.toggle();
+      });
+
+      // Tabs
+      container.querySelectorAll('[data-modal-tab]').forEach((tabBtn) => {
+        tabBtn.addEventListener('click', () => {
+          state.activeModalTab = tabBtn.getAttribute('data-modal-tab');
+          renderProductModalContent();
+        });
+      });
+
+      // Add to bag / Buy now
+      document.getElementById('modal-add-to-bag-btn')?.addEventListener('click', () => {
+        addToCart(p.id, 1);
+        closeProductDetail();
+        openCartDrawer();
+      });
+      document.getElementById('modal-buy-now-btn')?.addEventListener('click', () => {
+        addToCart(p.id, 1);
+        closeProductDetail();
+        openCheckoutModal();
+      });
+    }
+
+    // =======================================================================
+    // 8. SHOPPING BAG, PROMO CODES, CARD CHECKOUT & DIGITAL RECEIPTS
+    // =======================================================================
+    function addToCart(productId, qty = 1) {
+      const idx = Math.max(0, Math.min(TOTAL_PRODUCTS - 1, Number(productId) - 1));
+      const prod = getProductByIndex(idx);
+      const existing = state.cart.find((item) => item.id === prod.id);
+      if (existing) {
+        existing.qty += qty;
+      } else {
+        state.cart.push({
+          id: prod.id,
+          sku: prod.sku,
+          name: prod.name,
+          price: prod.price,
+          image: prod.gallery[0].src,
+          fallback: prod.gallery[0].fallback,
+          qty
+        });
+      }
+      saveState();
+      renderCart();
+    }
+
+    function updateCartQty(productId, delta) {
+      const item = state.cart.find((x) => x.id === productId);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) {
+        state.cart = state.cart.filter((x) => x.id !== productId);
+      }
+      saveState();
+      renderCart();
+    }
+
+    function computeCartTotals() {
+      const subtotal = state.cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+      let discountRate = 0;
+      const code = (state.promoCode || '').trim().toUpperCase();
+      if (code === 'VELOURA15') discountRate = 0.15;
+      else if (code === 'VLR20') discountRate = 0.20;
+
+      const discount = subtotal * discountRate;
+      const discountedSubtotal = Math.max(0, subtotal - discount);
+      const tax = discountedSubtotal * 0.08;
+      const shipping = discountedSubtotal === 0 || discountedSubtotal >= 120 ? 0 : 9.95;
+      const total = discountedSubtotal + tax + shipping;
+
+      return { subtotal, discount, tax, shipping, total, code, validCode: discountRate > 0 };
+    }
+
+    function renderCart() {
+      const totalCount = state.cart.reduce((sum, item) => sum + item.qty, 0);
+      document.getElementById('cart-badge-count').textContent = totalCount;
+      document.getElementById('top-order-count').textContent = state.orders.length;
+
+      const listEl = document.getElementById('cart-items-container');
+      if (state.cart.length === 0) {
+        listEl.innerHTML = `
+          <div class="text-center py-12 space-y-2">
+            <div class="font-serif-luxury text-2xl font-bold">Your bag is empty</div>
+            <p class="text-xs" style="color: var(--text-secondary);">Add products from Catalog VLR-5000 to begin checkout.</p>
+          </div>
+        `;
+      } else {
+        listEl.innerHTML = state.cart.map((item) => `
+          <div class="p-3 rounded-2xl veloura-card flex items-center gap-3">
+            <img src="${item.image}" data-fallback="${item.fallback}" alt="${item.name}" class="w-16 h-16 rounded-xl object-cover shrink-0 cart-item-img" />
+            <div class="flex-1 min-w-0">
+              <div class="text-[10px] font-mono font-bold" style="color: var(--accent);">${item.sku}</div>
+              <div class="font-serif-luxury text-base font-bold truncate">${item.name}</div>
+              <div class="text-xs font-semibold" style="color: var(--text-secondary);">$${(item.price * item.qty).toFixed(2)}</div>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <button type="button" onclick="updateCartQty(${item.id}, -1)" class="w-7 h-7 rounded-lg veloura-elevated font-bold text-xs cursor-pointer">−</button>
+              <span class="text-xs font-bold w-5 text-center">${item.qty}</span>
+              <button type="button" onclick="updateCartQty(${item.id}, 1)" class="w-7 h-7 rounded-lg veloura-elevated font-bold text-xs cursor-pointer">+</button>
+            </div>
+          </div>
+        `).join('');
+
+        listEl.querySelectorAll('.cart-item-img').forEach((img) => {
+          img.addEventListener('error', function onErr() {
+            img.removeEventListener('error', onErr);
+            img.src = img.getAttribute('data-fallback');
+          });
+        });
+      }
+
+      const totals = computeCartTotals();
+      document.getElementById('cart-subtotal').textContent = `$${totals.subtotal.toFixed(2)}`;
+      document.getElementById('cart-discount').textContent = `-$${totals.discount.toFixed(2)}`;
+      document.getElementById('cart-tax').textContent = `$${totals.tax.toFixed(2)}`;
+      document.getElementById('cart-shipping').textContent = totals.shipping === 0 ? 'FREE' : `$${totals.shipping.toFixed(2)}`;
+      document.getElementById('cart-total').textContent = `$${totals.total.toFixed(2)}`;
+      document.getElementById('checkout-due-amount').textContent = `$${totals.total.toFixed(2)}`;
+
+      const promoInput = document.getElementById('promo-code-input');
+      const promoMsg = document.getElementById('promo-status-msg');
+      if (state.promoCode) {
+        promoInput.value = state.promoCode;
+        if (totals.validCode) {
+          promoMsg.textContent = `Promo ${totals.code} applied!`;
+        } else {
+          promoMsg.textContent = `Code "${state.promoCode}" not recognized (try VELOURA15 or VLR20).`;
+        }
+      } else {
+        promoMsg.textContent = '';
+      }
+
+      document.getElementById('open-checkout-btn').disabled = state.cart.length === 0;
+    }
+
+    function openCartDrawer() {
+      const backdrop = document.getElementById('cart-drawer-backdrop');
+      const drawer = document.getElementById('cart-drawer');
+      backdrop.classList.remove('hidden');
+      requestAnimationFrame(() => {
+        drawer.classList.remove('translate-x-full');
+      });
+    }
+
+    function closeCartDrawer() {
+      const backdrop = document.getElementById('cart-drawer-backdrop');
+      const drawer = document.getElementById('cart-drawer');
+      drawer.classList.add('translate-x-full');
+      setTimeout(() => {
+        backdrop.classList.add('hidden');
+      }, 280);
+    }
+
+    function detectCardBrand(numStr) {
+      const digits = numStr.replace(/\D/g, '');
+      if (/^4/.test(digits)) return 'VISA';
+      if (/^5[1-5]/.test(digits) || /^2[2-7]/.test(digits)) return 'MASTERCARD';
+      if (/^3[47]/.test(digits)) return 'AMEX';
+      return 'CARD';
+    }
+
+    function openCheckoutModal() {
+      if (state.cart.length === 0) return;
+      closeCartDrawer();
+      const totals = computeCartTotals();
+      document.getElementById('checkout-due-amount').textContent = `$${totals.total.toFixed(2)}`;
+      document.getElementById('checkout-error-msg').classList.add('hidden');
+      const modal = document.getElementById('checkout-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeCheckoutModal() {
+      const modal = document.getElementById('checkout-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function openOrdersModal(highlightLatest = false) {
+      const modal = document.getElementById('orders-modal');
+      const area = document.getElementById('receipt-print-area');
+
+      if (state.orders.length === 0) {
+        area.innerHTML = `
+          <div class="text-center py-10 space-y-2">
+            <div class="font-serif-luxury text-2xl font-bold">No orders placed yet</div>
+            <p class="text-xs" style="color: var(--text-secondary);">Complete a card checkout to generate your instant digital receipt.</p>
+          </div>
+        `;
+      } else {
+        area.innerHTML = state.orders.map((ord, idx) => `
+          <div class="p-4 sm:p-5 rounded-2xl veloura-elevated space-y-3" style="${highlightLatest && idx === 0 ? 'border: 2px solid var(--accent);' : ''}">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-2" style="border-bottom: 1px solid var(--border-color);">
+              <div>
+                <div class="text-[11px] font-bold uppercase tracking-wider" style="color: var(--accent);">Digital Receipt • ${ord.orderId}</div>
+                <div class="text-xs" style="color: var(--text-secondary);">${ord.dateStr} • ${ord.cardBrand} •••• ${ord.last4}</div>
+              </div>
+              <div class="text-lg font-bold">$${ord.total.toFixed(2)}</div>
+            </div>
+            <div class="text-xs space-y-1" style="color: var(--text-secondary);">
+              <div><strong>Customer:</strong> ${ord.customerName} (${ord.customerEmail})</div>
+              <div><strong>Ship To:</strong> ${ord.shippingAddress}</div>
+            </div>
+            <div class="space-y-1 pt-1">
+              ${ord.items.map((it) => `
+                <div class="flex justify-between text-xs">
+                  <span>${it.sku} — ${it.name} × ${it.qty}</span>
+                  <span class="font-semibold">$${(it.price * it.qty).toFixed(2)}</span>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `).join('');
+      }
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeOrdersModal() {
+      const modal = document.getElementById('orders-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // =======================================================================
+    // 9. EVENT LISTENERS & INITIALIZATION
+    // =======================================================================
+    document.addEventListener('DOMContentLoaded', () => {
+      applyTheme(state.theme);
+      renderCategories();
+      renderCatalog();
+      renderCart();
+
+      // Hero image fallbacks
+      attachSmartFallback(document.getElementById('hero-img-1'), 'VLR-0001 Elixir', 0);
+      attachSmartFallback(document.getElementById('hero-img-2'), 'VLR-2005 Serum', 1);
+
+      // Theme buttons
+      document.querySelectorAll('[data-theme-btn]').forEach((btn) => {
+        btn.addEventListener('click', () => applyTheme(btn.getAttribute('data-theme-btn')));
+      });
+
+      // Quick studio view button
+      document.getElementById('quick-sample-product-btn').addEventListener('click', () => openProductDetail(1));
+
+      // Clear category button
+      document.getElementById('clear-category-btn').addEventListener('click', () => {
+        state.category = 'ALL';
+        state.page = 1;
+        renderCategories();
+        renderCatalog();
+      });
+
+      // Search & clear search
+      const searchInput = document.getElementById('search-input');
+      const clearSearchBtn = document.getElementById('clear-search-btn');
+      searchInput.addEventListener('input', () => {
+        state.search = searchInput.value;
+        state.page = 1;
+        clearSearchBtn.classList.toggle('hidden', !state.search.trim());
+        renderCatalog();
+      });
+      clearSearchBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        state.search = '';
+        state.page = 1;
+        clearSearchBtn.classList.add('hidden');
+        renderCatalog();
+      });
+
+      // Faceted filters & sort
+      document.getElementById('filter-hair-type').addEventListener('change', (e) => {
+        state.hairType = e.target.value;
+        state.page = 1;
+        renderCatalog();
+      });
+      document.getElementById('filter-concern').addEventListener('change', (e) => {
+        state.concern = e.target.value;
+        state.page = 1;
+        renderCatalog();
+      });
+      document.getElementById('filter-gender').addEventListener('change', (e) => {
+        state.gender = e.target.value;
+        state.page = 1;
+        renderCatalog();
+      });
+      document.getElementById('filter-max-price').addEventListener('input', (e) => {
+        state.maxPrice = Number(e.target.value);
+        document.getElementById('price-range-label').textContent = `Up to $${state.maxPrice}`;
+        state.page = 1;
+        renderCatalog();
+      });
+      document.getElementById('sort-select').addEventListener('change', (e) => {
+        state.sort = e.target.value;
+        state.page = 1;
+        renderCatalog();
+      });
+      document.getElementById('reset-all-filters-btn').addEventListener('click', resetAllFilters);
+
+      // Product modal close handlers
+      document.getElementById('close-product-modal').addEventListener('click', closeProductDetail);
+      document.getElementById('product-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'product-modal') closeProductDetail();
+      });
+
+      // Cart drawer handlers
+      document.getElementById('open-cart-btn').addEventListener('click', openCartDrawer);
+      document.getElementById('close-cart-btn').addEventListener('click', closeCartDrawer);
+      document.getElementById('cart-drawer-backdrop').addEventListener('click', (e) => {
+        if (e.target.id === 'cart-drawer-backdrop') closeCartDrawer();
+      });
+
+      // Promo code apply
+      document.getElementById('apply-promo-btn').addEventListener('click', () => {
+        state.promoCode = document.getElementById('promo-code-input').value.trim().toUpperCase();
+        saveState();
+        renderCart();
+      });
+
+      // Checkout modal handlers
+      document.getElementById('open-checkout-btn').addEventListener('click', openCheckoutModal);
+      document.getElementById('close-checkout-modal').addEventListener('click', closeCheckoutModal);
+      document.getElementById('checkout-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'checkout-modal') closeCheckoutModal();
+      });
+
+      // Test card autofill
+      const cardNumInput = document.getElementById('checkout-card-number');
+      const expiryInput = document.getElementById('checkout-expiry');
+      const cvcInput = document.getElementById('checkout-cvc');
+      const brandLabel = document.getElementById('detected-card-brand');
+
+      cardNumInput.addEventListener('input', () => {
+        const digits = cardNumInput.value.replace(/\D/g, '').slice(0, 16);
+        const grouped = digits.match(/.{1,4}/g)?.join(' ') || '';
+        cardNumInput.value = grouped;
+        brandLabel.textContent = detectCardBrand(digits);
+      });
+
+      expiryInput.addEventListener('input', () => {
+        const digits = expiryInput.value.replace(/\D/g, '').slice(0, 4);
+        expiryInput.value = digits.length > 2 ? `${digits.slice(0, 2)}/${digits.slice(2)}` : digits;
+      });
+
+      document.querySelectorAll('[data-test-card]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const type = btn.getAttribute('data-test-card');
+          if (type === 'visa') {
+            cardNumInput.value = '4242 4242 4242 4242';
+            expiryInput.value = '12/29';
+            cvcInput.value = '424';
+            brandLabel.textContent = 'VISA';
+          } else if (type === 'mastercard') {
+            cardNumInput.value = '5555 4444 3333 5555';
+            expiryInput.value = '10/28';
+            cvcInput.value = '555';
+            brandLabel.textContent = 'MASTERCARD';
+          } else {
+            cardNumInput.value = '3782 8224 6310 0005';
+            expiryInput.value = '09/29';
+            cvcInput.value = '8421';
+            brandLabel.textContent = 'AMEX';
+          }
+        });
+      });
+
+      // Checkout form submission
+      document.getElementById('checkout-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const errEl = document.getElementById('checkout-error-msg');
+        const rawDigits = cardNumInput.value.replace(/\D/g, '');
+        if (rawDigits.length < 13) {
+          errEl.textContent = 'Please enter a valid card number (or use one of the test card buttons above).';
+          errEl.classList.remove('hidden');
+          return;
+        }
+        errEl.classList.add('hidden');
+
+        const totals = computeCartTotals();
+        const orderRecord = {
+          orderId: 'VLR-ORD-' + Math.floor(100000 + Math.random() * 900000),
+          dateStr: new Date().toLocaleString(),
+          customerName: document.getElementById('checkout-name').value.trim(),
+          customerEmail: document.getElementById('checkout-email').value.trim(),
+          shippingAddress: document.getElementById('checkout-address').value.trim(),
+          cardBrand: detectCardBrand(rawDigits),
+          last4: rawDigits.slice(-4),
+          items: state.cart.map((x) => ({ ...x })),
+          subtotal: totals.subtotal,
+          discount: totals.discount,
+          tax: totals.tax,
+          shipping: totals.shipping,
+          total: totals.total
+        };
+
+        state.orders.unshift(orderRecord);
+        state.cart = [];
+        saveState();
+        renderCart();
+        closeCheckoutModal();
+        openOrdersModal(true);
+      });
+
+      // Orders & Receipt modal handlers
+      document.getElementById('open-orders-top-btn').addEventListener('click', () => openOrdersModal(false));
+      document.getElementById('close-orders-modal').addEventListener('click', closeOrdersModal);
+      document.getElementById('done-orders-btn').addEventListener('click', closeOrdersModal);
+      document.getElementById('orders-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'orders-modal') closeOrdersModal();
+      });
+      document.getElementById('print-receipt-btn').addEventListener('click', () => window.print());
+    });
+  </script>
+</body>
+</html>
